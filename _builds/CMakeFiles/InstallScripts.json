@@ -1,0 +1,16 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/olgal/workspace/lab07/_builds/cmake_install.cmake",
+		"C:/Users/olgal/workspace/lab07/_builds/formatter_lib/cmake_install.cmake",
+		"C:/Users/olgal/workspace/lab07/_builds/formatter_ex_lib/cmake_install.cmake",
+		"C:/Users/olgal/workspace/lab07/_builds/solver_lib/cmake_install.cmake",
+		"C:/Users/olgal/workspace/lab07/_builds/banking/cmake_install.cmake",
+		"C:/Users/olgal/workspace/lab07/_builds/googletest/cmake_install.cmake",
+		"C:/Users/olgal/workspace/lab07/_builds/googletest/googlemock/cmake_install.cmake",
+		"C:/Users/olgal/workspace/lab07/_builds/googletest/googletest/cmake_install.cmake",
+		"C:/Users/olgal/workspace/lab07/_builds/hello_world_application/cmake_install.cmake",
+		"C:/Users/olgal/workspace/lab07/_builds/solver_application/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

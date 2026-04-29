@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "formatter.dir\\Debug\\formatter.obj",
+            "outputs": [
+                "C:\\Users\\olgal\\workspace\\lab07\\_builds\\formatter_lib\\Debug\\formatter.pdb",
+                "formatter.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

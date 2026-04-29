@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\olgal\workspace\lab07\_builds\CMakeFiles\238f30ae5bb5e622240e3c2ac4e1c5a3\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B00F1897-FF4E-3056-BAE0-281D054C1A0E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

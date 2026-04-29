@@ -1,0 +1,10 @@
+^C:\USERS\OLGAL\WORKSPACE\LAB07\_BUILDS\CMAKEFILES\A3C9262055B09171A2241AB77DA9467E\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/olgal/workspace/lab07 -BC:/Users/olgal/workspace/lab07/_builds --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/olgal/workspace/lab07/_builds/lab07.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
